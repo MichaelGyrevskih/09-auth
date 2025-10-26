@@ -1,5 +1,6 @@
 import "./globals.css";
 import TanStackProvider from "../components/TanStackProvider/TanStackProvider";
+import AuthProvider from "../components/AuthProvider/AuthProvider";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
 import { Roboto } from "next/font/google";
@@ -39,10 +40,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={roboto.variable}>
       <body>
-        <Header />
-        <TanStackProvider>{children}</TanStackProvider>
-        <div id="modal-root"></div>
-        <Footer />
+        <TanStackProvider>
+          <AuthProvider>
+            <Header />
+            {children}
+            <div id="modal-root"></div>
+            <Footer />
+          </AuthProvider>
+        </TanStackProvider>
       </body>
     </html>
   );

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import AuthNavigation from "../AuthNavigation/AuthNavigation";
 import styles from "./Header.module.css";
 
 export default function Header() {
@@ -14,6 +15,7 @@ export default function Header() {
       <li>
         <Link href="/notes">Notes</Link>
       </li>
+      <AuthNavigation />
     </ul>
   </nav>
 </header>
