@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { checkSession } from '../../lib/api/clientApi';
-import { useAuthStore } from '../../lib/store/authStore';
+import { checkSession } from '@/lib/api/clientApi';
+import { useAuthStore } from '@/lib/store/authStore';
 
 interface AuthProviderProps {
   children: React.ReactNode;

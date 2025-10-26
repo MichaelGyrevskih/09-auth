@@ -4,21 +4,21 @@ import { useEffect, useState } from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { getMe } from '../../../lib/api/clientApi';
-import { useAuthStore } from '../../../lib/store/authStore';
-import { User } from '../../../types/user';
+import { getMe } from '@/lib/api/clientApi';
+import { useAuthStore } from '@/lib/store/authStore';
+import { User } from '@/types/user';
 import css from './page.module.css';
 
 export default function ProfilePage() {
   const [user, setUser] = useState<User | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const { user: authUser, setUser } = useAuthStore();
+  const { user: authUser, setUser: setAuthUser } = useAuthStore();
 
   useEffect(() => {
     const fetchUser = async () => {
       try {
         const userData = await getMe();
-        setUser(userData);
+        setAuthUser(userData);
       } catch (error) {
         console.error('Failed to fetch user:', error);
       } finally {
@@ -32,7 +32,7 @@ export default function ProfilePage() {
     } else {
       fetchUser();
     }
-  }, [authUser, setUser]);
+  }, [authUser, setAuthUser]);
 
   if (isLoading) {
     return <div>Loading...</div>;

@@ -5,7 +5,6 @@ import css from "./CreateNote.module.css";
 export const metadata: Metadata = {
   title: "Create Note | NoteHub",
   description: "Create a new note in NoteHub. Organize your thoughts, tasks, and ideas with our intuitive note-taking application.",
-  url: "https://notehub.app/notes/action/create",
   openGraph: {
     title: "Create Note | NoteHub",
     description: "Create a new note in NoteHub. Organize your thoughts, tasks, and ideas with our intuitive note-taking application.",

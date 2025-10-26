@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "404 - Page Not Found | NoteHub",
   description: "Sorry, the page you are looking for does not exist. Return to NoteHub to continue managing your notes.",
-  url: "https://notehub.app/404",
   openGraph: {
     title: "404 - Page Not Found | NoteHub",
     description: "Sorry, the page you are looking for does not exist. Return to NoteHub to continue managing your notes.",

@@ -3,9 +3,9 @@
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
-import { getMe, updateMe } from '../../../lib/api/clientApi';
-import { useAuthStore } from '../../../lib/store/authStore';
-import { User } from '../../../types/user';
+import { getMe, updateMe } from '@/lib/api/clientApi';
+import { useAuthStore } from '@/lib/store/authStore';
+import { User } from '@/types/user';
 import css from './page.module.css';
 
 export default function EditProfilePage() {
